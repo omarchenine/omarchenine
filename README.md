@@ -21,7 +21,7 @@ I'm a Computer Science Engineer passionate about building intelligent systems an
 | **VOXORA** | Multi-Tenant AI Receptionist Platform. | AI/Backend | [Repo](https://github.com/omarchenine/voxora-ai-receptionist) / [Demo](https://omarchenine.github.io/voxora-ai-receptionist/) |
 | **NUROX** | Neural Networks from First Principles. | NumPy | [Repo](https://github.com/omarchenine/Neural_Net) / [Demo](https://omarchenine.github.io/Neural_Net/) |
 | **YOLOv8** | Real-time Computer Vision & Detection. | CV | [Repo](https://github.com/omarchenine/yolov8-object-detection-app) / [Demo](https://yolov8-object-detection-app.streamlit.app/) |
-| **PORTFOLIO** | 2026 Personal Engineering Lab. | Full-Stack | [Repo](https://github.com/omarchenine/portfolio-2026) / [Live](https://portfolio-2026-omar-chenine.vercel.app/) |
+| **PORTFOLIO** | 2026 Personal Engineering Lab. | Full-Stack | [Repo](https://github.com/omarchenine/portfolio-2026) / [Live](https://chenine.tech) |
 
 ---
 
@@ -49,5 +49,5 @@ I'm a Computer Science Engineer passionate about building intelligent systems an
 <p align="center">
   <a href="mailto:sifoomar7@gmail.com">📩 Email</a> | 
   <a href="https://www.linkedin.com/in/chenine-omar-seifeddine">🔗 LinkedIn</a> |
-  <a href="https://portfolio-2026-omar-chenine.vercel.app/">🌐 Portfolio</a>
+  <a href="https://chenine.tech">🌐 Portfolio</a>
 </p>
