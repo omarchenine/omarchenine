@@ -7,16 +7,12 @@
 
 ---
 
-### // SYSTEM STATUS
-`[INIT_NEURAL_NETWORK]` ... `[LOAD_KNOWLEDGE_BASE]` ... `[READY]`
+### // SKILLS & CORE COMPETENCIES
+`[INTELLIGENT_SYSTEMS]` `[MACHINE_LEARNING]` `[COMPUTER_VISION]` `[AI_AGENTS]` `[FULL_STACK_ARCHITECTURE]`
 
-I am Omar, a Full-stack Architect and AI Engineer specializing in building autonomous, multi-tenant AI systems that run locally. I believe in privacy, efficiency, and robust engineering.
+I am a Computer Science Engineer dedicated to engineering intelligence. I bridge the gap between AI research and practical, high-performance software applications. My focus is on building robust, autonomous, and local-first systems that solve complex, real-world problems.
 
-### // CORE PROJECTS
-- **[Voxora AI Receptionist](https://github.com/omarchenine/voxora-ai-receptionist)**: A multi-tenant, local AI receptionist that uses Ollama for the brain, and faster-whisper/Piper for voice. Runs 100% locally with no cloud dependencies.
-- **[Neural Net Implementation](https://github.com/omarchenine/Neural_Net)**: A deep dive into the fundamentals of neural architecture.
-- **[YOLOv8 Detection App](https://github.com/omarchenine/yolov8-object-detection-app)**: Real-time object detection implementation.
-- **[Portfolio 2026](https://github.com/omarchenine/portfolio-2026)**: A modern, futuristic personal site.
+---
 
 ### // TECH STACK
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -26,12 +22,22 @@ I am Omar, a Full-stack Architect and AI Engineer specializing in building auton
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+---
+
+### // PROJECTS
+- **[Voxora AI Receptionist](https://github.com/omarchenine/voxora-ai-receptionist)**
+- **[Neural Net Implementation](https://github.com/omarchenine/Neural_Net)**
+- **[YOLOv8 Detection App](https://github.com/omarchenine/yolov8-object-detection-app)**
+- **[Portfolio 2026](https://github.com/omarchenine/portfolio-2026)**
+
+---
+
 ### // ANALYTICS
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omarchenine&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
 ---
 
-> *“Stay curious, stay local, build robust.”*
+> *“Engineering Intelligence. Building What Comes Next.”*
 
 <div align="center">
   <a href="mailto:omar.chenine@gmail.com">📩 Contact</a> | 
