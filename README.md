@@ -33,7 +33,10 @@ I am a Computer Science Engineer dedicated to engineering intelligence. I bridge
 ---
 
 ### // ANALYTICS
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omarchenine&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=omarchenine&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarchenine&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
 ---
 
