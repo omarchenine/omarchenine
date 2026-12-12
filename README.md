@@ -55,8 +55,6 @@ I'm a Computer Science Engineer passionate about building intelligent systems an
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=omarchenine&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117&title_color=00E5FF&icon_color=BD93F9&text_color=C9D1D9" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarchenine&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&langs_count=8" />
-  <br/><br/>
-  <img width="75%" src="https://streak-stats.demolab.com?user=omarchenine&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=BD93F9&currStreakLabel=00E5FF" />
 </div>
 
 ---
